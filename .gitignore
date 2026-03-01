@@ -1,0 +1,17 @@
+cat << 'EOF' > .gitignore
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Node / React
+node_modules/
+dist/
+build/
+.env
+
+# OS
+.DS_Store
+EOF
